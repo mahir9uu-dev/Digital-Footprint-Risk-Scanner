@@ -1,0 +1,19 @@
+=== WELCOME TO DIGITAL FOOTPRINT RISK SCANNER ^EMAIL VALIDITY CHECKER^ ===
+
+Enter Email: test@example.com
+
+[?] Email Format Check
+[?] Domain Analysis
+   ? Unknown/custom domain
+[?] Username Analysis
+   ? Normal username
+[?] Email Strength Check
+   ? Moderate
+
+=== FINAL RISK REPORT ===
+Risk Score: 33 / 100
+?? MEDIUM RISK
+
+=== RECOMMENDATIONS ===
+- Improve email uniqueness
+- Limit public exposure
